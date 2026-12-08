@@ -1,5 +1,0 @@
-model,gt_plants,base_matched,adpv_matched,paired_plants,paired_plants_in_registry
-RandLA-Net,102,50,87,50,50
-PointNet2-RGB,102,45,89,45,45
-PointNeXt-L,102,36,71,36,36
-PointGroup,102,36,89,35,35

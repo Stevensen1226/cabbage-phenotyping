@@ -1,4 +1,0 @@
-﻿split,model,state,precision,recall,f1,mIoU,MAE_count
-test,PointGroup pure NMS,Base,0.740079,0.255178,0.337340,0.820146,12.666667
-test,PointGroup pure NMS,Split only,0.950000,0.465314,0.529516,0.813213,11.500000
-test,PointGroup pure NMS,Split+merge,0.981481,0.486148,0.556749,0.808733,11.333333
