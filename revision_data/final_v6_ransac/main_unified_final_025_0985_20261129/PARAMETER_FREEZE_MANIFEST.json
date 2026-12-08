@@ -1,0 +1,98 @@
+﻿{
+    "schema_version":  "1.0",
+    "status":  "FROZEN_BEFORE_TEST_EVALUATION",
+    "frozen_at":  "2026-11-29T15:02:20+08:00",
+    "selected_configuration":  {
+                                   "min_peak_dist_m":  0.25,
+                                   "valley_depth_rel":  0.985,
+                                   "applied_to":  "instance.pca_split"
+                               },
+    "selection_basis":  {
+                            "dataset":  "training/validation only",
+                            "selection_metric":  "pooled native-density validation instance F1",
+                            "pooled_f1_rank":  1,
+                            "instance_precision":  0.84809173669467786,
+                            "instance_recall":  0.77946570972886764,
+                            "instance_f1":  0.81053382039139155,
+                            "instance_miou":  0.70629125940417326,
+                            "count_mae":  1.625,
+                            "coverage":  0.77946570972886764,
+                            "grid":  {
+                                         "min_peak_dist_m":  [
+                                                                 0.2,
+                                                                 0.25,
+                                                                 0.3,
+                                                                 0.35,
+                                                                 0.4
+                                                             ],
+                                         "valley_depth_rel":  [
+                                                                  0.98,
+                                                                  0.985,
+                                                                  0.99,
+                                                                  0.995,
+                                                                  1
+                                                              ],
+                                         "native_density_pairs":  25
+                                     }
+                        },
+    "split":  {
+                  "train_scenes":  [
+                                       "cloudR1",
+                                       "cloudR4",
+                                       "cloudR7",
+                                       "cloudR8",
+                                       "cloudR10",
+                                       "cloudR11",
+                                       "cloudR13",
+                                       "cloudR15",
+                                       "cloudR17",
+                                       "cloudR19",
+                                       "cloudR21",
+                                       "cloudR22",
+                                       "cloudR23"
+                                   ],
+                  "validation_scenes":  [
+                                            "cloudR3",
+                                            "cloudR6",
+                                            "cloudR16",
+                                            "cloudR20"
+                                        ],
+                  "test_scenes":  [
+                                      "cloudR2",
+                                      "cloudR5",
+                                      "cloudR9",
+                                      "cloudR12",
+                                      "cloudR14",
+                                      "cloudR18"
+                                  ],
+                  "validation_test_overlap":  [
+
+                                              ],
+                  "test_plant_count":  102,
+                  "test_policy":  "single final evaluation after parameter freeze; no test-driven selection"
+              },
+    "exclusions":  [
+                       "No test scene was used in the 25-pair sensitivity grid.",
+                       "The old 0.30/0.90 preset is not a result selected by this grid."
+                   ],
+    "evaluation_outputs":  {
+                               "main":  "E:\\Cabbage\\revision_data\\final_v6_ransac\\main_unified_final_025_0985_20261129",
+                               "hdbscan":  "revision_data/final_v6_ransac/hdbscan_final_025_0985_20261129",
+                               "paired":  "revision_data/final_v6_ransac/paired_final_025_0985_20261129",
+                               "ablation":  "revision_data/final_v6_ransac/ablation_final_025_0985_20261129",
+                               "efficiency":  "revision_data/final_v6_ransac/efficiency_final_025_0985_20261129"
+                           },
+    "sha256":  {
+                   "revision_data\\final_v6_ransac\\joint_hyperparam_sensitivity_active_20261127\\expanded_joint_all_metrics_ranked.csv":  "A0C691B81DC9350E52613D999000E48470E7B0C5FC1555544DD80FFFE86C05FC",
+                   "revision_data\\final_v6_ransac\\joint_hyperparam_sensitivity_active_20261127\\SAMPLING_RATE_FACTORIAL_AUDIT_OK.json":  "3E219405D5A3A59E21B2F8E326DE01ACBD7A7250595DA60925623925B53E2150",
+                   "revision_data\\splits\\val_scenes.txt":  "F10FEB0B10839668360DFDBD70C6A396B839935E606B7DC3BA360B38DB851F33",
+                   "revision_data\\splits\\test_scenes.txt":  "7494F8D5C33F4EAA44FA3567AED5558076F279304F389F8480906B130DD3702A",
+                   "revision_data\\splits\\train_scenes.txt":  "2AB77309FBDC87581BA439B85B4C245B0F2859675160453691BCD14422DC24EB",
+                   "revision_data\\splits\\test_plant_registry.csv":  "44CABECFAB40169ED3C2CFECA2423F9E7CBD7FE83F8F0DAFF556361DBB68A9F3",
+                   "revision_data\\tools\\eval_unified_main_20261111.py":  "6FE867D5DF5C6C6417EB45CEABD4917A82B198B1D95B6D4412085E6DC6C2FB13",
+                   "revision_data\\tools\\eval_hdbscan_final_20261129.py":  "AA76C4688D59672518C8AAD1756997FBA4CF3877992F30FDA9F38D8C3D245910",
+                   "revision_data\\tools\\rerun_trait_pairs_20261111.py":  "4D70566507484E78ACE1C3001C816D893FF22172874330AA7600572F98AEBB83",
+                   "revision_data\\tools\\eval_retrained_ablation.py":  "6790F2F0548E0435803B2ADFBE1E7805C6F6E1044D091FD9590E57F2076B701F",
+                   "revision_data\\tools\\benchmark_main_efficiency_20261111.py":  "3E182F7BC5A5970BFA5E686692F2FAB39589A7DBE5989E3BFDAAD962BC4398B9"
+               }
+}

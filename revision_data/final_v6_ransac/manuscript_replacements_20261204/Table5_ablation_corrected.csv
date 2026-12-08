@@ -1,0 +1,13 @@
+﻿split,model,state,precision,recall,f1,mIoU_ins,MAE_count
+test,PointGroup,Base,0.593519,0.415448,0.485908,0.756999,5.666667
+test,PointGroup,Split only,0.769712,0.871784,0.815104,0.758366,3.0
+test,PointGroup,Split+merge,0.860541,0.927339,0.890359,0.759713,2.166667
+test,PointNeXt-L,Base,0.539782,0.392069,0.45271,0.654808,5.5
+test,PointNeXt-L,Split only,0.698501,0.736696,0.715413,0.708088,1.666667
+test,PointNeXt-L,Split+merge,0.772531,0.778545,0.774636,0.715596,1.0
+val,PointGroup,Base,0.291667,0.122807,0.172619,0.51725,8.75
+val,PointGroup,Split only,0.639316,0.804386,0.709071,0.724459,4.5
+val,PointGroup,Split+merge,0.747483,0.847368,0.793499,0.745178,2.25
+val,PointNeXt-L,Base,0.461111,0.29362,0.357629,0.654032,5.25
+val,PointNeXt-L,Split only,0.670101,0.66252,0.664866,0.701774,1.25
+val,PointNeXt-L,Split+merge,0.839461,0.721132,0.775132,0.694895,2.25

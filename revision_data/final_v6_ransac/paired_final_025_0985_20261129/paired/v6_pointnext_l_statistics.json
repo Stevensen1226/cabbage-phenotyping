@@ -1,0 +1,66 @@
+{
+  "gt_plants": 102,
+  "base_matched": 36,
+  "adpv_matched": 71,
+  "paired_plants": 36,
+  "paired_plants_in_registry": 36,
+  "method": "paired absolute error; delta = ADPV - baseline; negative is better",
+  "statistics": [
+    {
+      "trait": "height_cm",
+      "n": 36,
+      "mean_base_abs_error": 3.2349027777777777,
+      "mean_adpv_abs_error": 3.4017777777777787,
+      "mean_delta_abs_error_adpv_minus_base": 0.1668750000000003,
+      "relative_change_pct": 5.158578525027074,
+      "ci95_low": -0.12514249999999977,
+      "ci95_high": 0.563506319444445,
+      "paired_t_p": 0.3659437646112109,
+      "wilcoxon_p": 0.7563688628810696,
+      "cohen_dz": 0.15266397017973027,
+      "holm_adjusted_p": 0.7563688628810696
+    },
+    {
+      "trait": "crown_diameter_mean_cm",
+      "n": 36,
+      "mean_base_abs_error": 9.960555555555556,
+      "mean_adpv_abs_error": 4.836805555555554,
+      "mean_delta_abs_error_adpv_minus_base": -5.123749999999999,
+      "relative_change_pct": -51.44040381504307,
+      "ci95_low": -7.8918125,
+      "ci95_high": -2.7003680555555567,
+      "paired_t_p": 0.0005453070885459027,
+      "wilcoxon_p": 0.00043777719457466354,
+      "cohen_dz": -0.6343083438093818,
+      "holm_adjusted_p": 0.0017511087782986542
+    },
+    {
+      "trait": "volume_alpha_cm3",
+      "n": 36,
+      "mean_base_abs_error": 491.1581861111111,
+      "mean_adpv_abs_error": 327.39557222222214,
+      "mean_delta_abs_error_adpv_minus_base": -163.76261388888892,
+      "relative_change_pct": -33.34213264071339,
+      "ci95_low": -325.9315546527778,
+      "ci95_high": -27.918002847222283,
+      "paired_t_p": 0.042683053692084694,
+      "wilcoxon_p": 0.049421966979675956,
+      "cohen_dz": -0.350576324577197,
+      "holm_adjusted_p": 0.14826590093902786
+    },
+    {
+      "trait": "compactness",
+      "n": 36,
+      "mean_base_abs_error": 0.006833333333333334,
+      "mean_adpv_abs_error": 0.0060750000000000005,
+      "mean_delta_abs_error_adpv_minus_base": -0.0007583333333333337,
+      "relative_change_pct": -11.097560973985727,
+      "ci95_low": -0.0018861111111111116,
+      "ci95_high": 0.0003277777777777778,
+      "paired_t_p": 0.1853957625099107,
+      "wilcoxon_p": 0.1208386531141816,
+      "cohen_dz": -0.22515051018475382,
+      "holm_adjusted_p": 0.2416773062283632
+    }
+  ]
+}

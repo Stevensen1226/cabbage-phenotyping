@@ -1,0 +1,17 @@
+{
+  "raw_traits": "/home/ylzhang/Cabbage_revision/revision_data/final_v6_ransac/paired_final_025_0985_20261129/raw_traits",
+  "paired_deltas": "/home/ylzhang/Cabbage_revision/revision_data/final_v6_ransac/paired_final_025_0985_20261129/v6_paired_trait_deltas.csv",
+  "statistics": "/home/ylzhang/Cabbage_revision/revision_data/final_v6_ransac/paired_final_025_0985_20261129/v6_paired_trait_statistics.csv",
+  "registry": "/home/ylzhang/Cabbage_revision/revision_data/splits/test_plant_registry.csv",
+  "models": [
+    "RandLA-Net",
+    "PointNet2-RGB",
+    "PointNeXt-L",
+    "PointGroup"
+  ],
+  "hyperparameters": {
+    "min_peak_dist_m": 0.25,
+    "valley_depth_rel": 0.985,
+    "applied_to": "instance.pca_split"
+  }
+}

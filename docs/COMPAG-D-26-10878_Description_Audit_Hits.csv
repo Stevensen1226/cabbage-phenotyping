@@ -1,0 +1,52 @@
+﻿number,page,severity,title,term,selected_occurrence,x0,y0,x1,y1
+1,1,P2,摘要结论边界,offers a reliable,,409.98,621.52,483.92,632.42
+1,1,P2,摘要结论边界,high-precision,,140.44,635.06,206.6,645.97
+1,1,P2,摘要结论边界,high-throughput,,346.48,635.06,424.73,645.97
+2,3,P2,贡献表述过强,robust instance refinement mechanism,,171.19,524.88,371.31,536.83
+2,3,P2,贡献表述过强,accurately rectify,,212.97,596.6,302.22,608.56
+3,4,P2,摘要延伸结论过强,support its robustness for high-throughput phenotyping,,252.7,548.76,540.03,560.71
+4,5,P1,数据划分描述自相矛盾,randomly partitioned,,142.32,697.64,251.1,709.59
+5,7,P2,地面滤波阈值含义不清,threshold ε was set to 0.025 m,,148.82,209.81,303.59,221.77
+6,10,P1,方法假设写得过于绝对,form distinct peaks,,95.81,618.25,196.45,630.2
+6,10,P1,方法假设写得过于绝对,natural segmentation boundaries,,178.26,642.15,346.22,654.11
+7,14,P1,把碎片错误归因于欠分割,This strategy effectively,,247.19,74.61,371.08,86.57
+8,14,P2,补全能力表述过强,"forming a single, continuous, and complete point cloud set",,72.0,241.97,373.16,253.92
+9,14,P0,checkpoint 协议写错,all baseline models,,343.83,393.31,441.95,405.27
+10,14,P1,训练环境与最终评价环境混写,NVIDIA GeForce RTX 5070,,307.27,441.13,458.44,453.08
+10,14,P1,训练环境与最终评价环境混写,PyTorch 2.11,,285.42,465.03,354.39,476.99
+11,14,P0,cloudR2 株数与总数矛盾,9 plants,1,76.55,632.39,116.65,644.34
+12,15,P1,统一超参数表暗示统一训练协议,Key hyperparameters used in the training phase,,203.97,72.77,451.3,84.72
+13,16,P1,模型名称与实验配置不统一,PointNet++,,78.74,276.95,133.4,286.91
+14,16,P0,Table 2 单个 recall 值错误,0.8699,,322.19,263.4,349.87,273.36
+15,16,P1,Table 2 最后一行缺配置标签,0.5935,,226.28,350.68,253.96,360.65
+16,17,P2,把所有配置都称为 model-clustering,13 model-clustering combinations,,284.43,361.51,458.64,373.46
+17,17,P1,PointGroup 流程描述不完整,downstream clustering algorithm,,237.6,241.97,405.16,253.92
+18,17,P0,正文仍用旧 recall 差,recall gains of 0.073,,411.55,672.31,516.21,684.26
+19,18,P1,PointGroup 增益归因不成立,relative gains,,72.0,337.6,139.63,349.55
+20,19,P1,PointGroup 行配置名称缺失,The PointGroup setting likewise improves,,119.75,491.49,333.71,503.45
+21,19,P2,场景名拼写错误,cloudyR9,,72.0,539.31,119.98,551.26
+22,19,P2,scene 与 model-scene case 混用,Among the six scenes where MeanShift decreases,,283.42,515.4,536.73,527.36
+23,20,P1,稳健性与泛化结论过强,confirm the robustness and generality,,211.17,522.05,405.63,534.01
+24,20,P1,Table 4 最后一行缺配置标签,Instance-level attribution,,135.17,72.77,264.99,84.72
+25,23,P0,正文图型描述与实际 Figure 7 不符,scatter plots only for the 16,,396.57,514.12,540.05,526.08
+25,23,P0,正文图型描述与实际 Figure 7 不符,linear fit line,,383.66,538.03,449.74,549.99
+26,23,P2,significant 被当作描述性副词,most significant improvements,,192.76,633.66,348.6,645.62
+27,24,P1,无证据的因果解释,likely because,,431.66,146.34,501.84,158.29
+28,24,P2,表型结论过强,providing reliable,,354.17,265.87,444.69,277.83
+29,25,P1,MAE 最小值缺少 θ0 条件,Counting error is lower at 0.20,,72.0,588.95,235.12,600.9
+29,25,P1,MAE 最小值缺少 θ0 条件,0.8750,,336.14,588.95,368.68,600.9
+30,26,P0,Table 5 PointGroup 行标签与数值不匹配,0.4941,,230.76,226.21,261.06,237.12
+31,26,P1,消融正文的 PointGroup 配置不明确,for the PointGroup,,441.86,394.78,540.05,406.74
+32,27,P1,两行消融不能支持强泛化结论,generalization capabilities,,72.0,289.78,204.1,301.74
+33,27,P1,跨作物章节标题过强,Cross-Crop Generalization Performance,,108.78,334.32,390.9,348.67
+34,27,P1,用定性图推出定量泛化,These results indicate that ADPV improves,,320.66,654.71,540.03,666.67
+35,28,P1,效率实验模型和配置描述不完整,four backbone-based configurations,,353.41,569.43,536.81,581.38
+36,28,P1,FPS 顺序没有对应模型,from 0.980 to,,470.49,665.06,540.08,677.01
+36,28,P1,FPS 顺序没有对应模型,from 0.820 to,,106.02,688.97,174.97,700.92
+36,28,P1,FPS 顺序没有对应模型,from 0.559 to,,213.05,688.97,281.99,700.92
+36,28,P1,FPS 顺序没有对应模型,from 0.516 to,,339.7,688.97,408.65,700.92
+37,29,P1,效率段模型名不统一,PointNet++,,333.01,343.0,397.23,354.95
+38,29,P1,Discussion 开头过度概括,experimental results demonstrate,,98.12,637.79,272.51,649.74
+38,29,P1,Discussion 开头过度概括,substantial performance improvements,,119.29,661.7,320.96,673.65
+39,31,P0,结论与指标结果矛盾,all segmentation metrics,,220.08,355.91,345.93,367.87
+40,31,P1,结论中的泛化过强,generalization capability,,72.0,523.27,197.85,535.22

@@ -1,8 +1,8 @@
-﻿# 致编辑的回复
+# 致编辑的回复
 
 **稿件题目：** Model-Agnostic Adaptive Density Peak–Valley Refinement for Densely Planted Cabbage Point Cloud Instance Segmentation  
 **前稿编号：** COMPAG-D-26-10878  
-**日期：** 2026 年 11 月 12 日
+**日期：** 2026 年 12 月 1 日
 
 尊敬的编辑：
 
@@ -35,7 +35,7 @@
 - 是否匹配、预测实例 ID、逐株 IoU；
 - 对应场景的 F1、instance mIoU 和 count MAE。
 
-同时补充了逐场景和逐株增益分析。Watershed-3D 的四个模型平均 F1 从 0.4924 提高到 0.8709；MeanShift 的四个模型平均 F1 从 0.8091 提高到 0.8725。最高 ADPV F1 为 0.9082，来自 RandLA-Net + MeanShift；PointNet2-RGB + Watershed-3D 为 0.9079。
+同时补充了逐场景和逐株增益分析。Watershed-3D 的四个模型平均 F1 从 0.4924 提高到 0.8629；MeanShift 的四个模型平均 F1 从 0.8091 提高到 0.8699。最高 ADPV F1 为 0.9094，来自 RandLA-Net + MeanShift；PointNet2-RGB + Watershed-3D 为 0.8866。
 
 逐场景分析还明确报告了 refinement 无效或负增益的情况：
 
@@ -46,10 +46,10 @@
 
 **支持文件**
 
-- `revision_data/final_v6_ransac/main_unified_20261112/scene_method_metrics.csv`
-- `revision_data/final_v6_ransac/main_unified_20261112/scene_plant_method_metrics.csv`
-- `revision_data/final_v6_ransac/main_unified_20261112/scene_gain_table.csv`
-- `revision_data/final_v6_ransac/main_unified_20261112/plant_gain_table.csv`
+- `revision_data/final_v6_ransac/main_unified_final_025_0985_20261129/scene_method_metrics.csv`
+- `revision_data/final_v6_ransac/main_unified_final_025_0985_20261129/scene_plant_method_metrics.csv`
+- `revision_data/final_v6_ransac/main_unified_final_025_0985_20261129/scene_gain_table.csv`
+- `revision_data/final_v6_ransac/main_unified_final_025_0985_20261129/plant_gain_table.csv`
 - `revision_data/splits/paper_split_v2.json`
 - `revision_data/splits/test_plant_registry.csv`
 
@@ -71,10 +71,10 @@
 
 | 模型 | Base 匹配 | ADPV 匹配 | 最终配对 |
 |---|---:|---:|---:|
-| RandLA-Net | 50 | 85 | 50 |
-| PointNet2-RGB | 45 | 91 | 45 |
-| PointNeXt-L | 36 | 73 | 36 |
-| PointGroup | 36 | 87 | 36 |
+| RandLA-Net | 50 | 87 | 50 |
+| PointNet2-RGB | 45 | 89 | 45 |
+| PointNeXt-L | 36 | 71 | 36 |
+| PointGroup | 36 | 89 | 35 |
 
 每一项性状均报告：
 
@@ -90,17 +90,16 @@
 
 - 四个 backbone 的冠幅直径误差均显著下降；
 - 四个 backbone 的株高变化均不显著；
-- α-shape 体积方向均下降，其中 RandLA-Net、PointNeXt-L 和 PointGroup 在 Holm 校正后显著；PointNet2-RGB 不显著；
-- 紧凑度仅 RandLA-Net 和 PointNeXt-L 在 Holm 校正后显著改善；
-- 不再声称所有性状一致改善，也不再声称 RandLA-Net 株高显著变差。
+- α-shape 体积误差仅 RandLA-Net 在 Holm 校正后显著下降；PointNet2-RGB、PointNeXt-L 和 PointGroup 的变化均不显著；
+- 紧凑度在四个 backbone 上均不显著；
 
 **支持文件**
 
-- `revision_data/final_v6_ransac/paired_rerun_20261111/v6_paired_trait_statistics.csv`
-- `revision_data/final_v6_ransac/paired_rerun_20261111/v6_paired_trait_deltas.csv`
-- `revision_data/final_v6_ransac/paired_rerun_20261111/pairing_flow.csv`
-- `revision_data/final_v6_ransac/figures/fig7_paired_trait_delta_rerun_20261111.png`
-- `revision_data/final_v6_ransac/figures/figS_paired_trait_identity_rerun_20261111.png`
+- `revision_data/final_v6_ransac/paired_final_025_0985_20261129/v6_paired_trait_statistics.csv`
+- `revision_data/final_v6_ransac/paired_final_025_0985_20261129/v6_paired_trait_deltas.csv`
+- `revision_data/final_v6_ransac/paired_final_025_0985_20261129/pairing_flow.csv`
+- `revision_data/final_v6_ransac/figures/fig7_paired_trait_delta.png`
+- `revision_data/final_v6_ransac/figures/figS_paired_trait_identity.png`
 
 ## 二、对编辑建议的其他修改
 
@@ -118,32 +117,31 @@
 - 新增匹配植株、丢失匹配植株和两侧均匹配植株的同株 ΔIoU；
 - MeanShift 的明确失效场景。
 
-### 3. 重跑受控消融和参数选择
+### 3. 受控消融与固定工作点
 
-受控消融已按固定划分重跑，包含 Base、仅拆分、拆分+回并三种状态。参数敏感性使用 17 个训练/验证场景中的 21 个粘连簇，6 个测试场景全部排除。
+受控消融已按固定划分重跑，包含 Base、仅拆分、拆分+回并三种状态，并报告实例级 P、R、F1、mIoU 和计数 MAE。
 
-最终保留 `min_peak_dist_m = 0.30 m`，其依据是完整密度下的计数误差和端到端验证 F1。`valley_depth_rel = 0.85–0.95` 在端到端验证上形成平台，最终保留 0.90。
+最终固定工作点为 `0.25/0.985`。该参数只在 4 个验证场景上选择一次，主指标为 PointNeXt-L 与 PointGroup 的池化 mean instance F1；测试场景不参与参数选择。该参数不是逐模型或逐指标最优，不能写成全局最优。参数热图与采样率曲线仅作为内部工程复核，不进入论文主图或主表。
 
 ### 4. 重新测量效率
 
-效率在相同的 6 个测试场景和 102 株 registry 上重新测量，并包含完整的 ADPV 路径和 KNN-R。ADPV 额外耗时为 117.6–176.7 ms/场景，相对完整流水线增加 5.3%–14.8%。
+效率在相同的 6 个测试场景和 102 株 registry 上重新测量，并包含完整的 ADPV 路径和 KNN-R。ADPV 额外耗时为 158.8–207.6 ms/场景，相对完整流水线增加 5.52%–12.46%。
 
 ### 5. HDBSCAN 主比较结果
 
-我们还将 HDBSCAN 纳入主比较，使用最终混合 checkpoint，在相同的 6 个测试场景和 102 株 registry 上评价。HDBSCAN Base 的 F1 为 0.0278–0.0581，加入 ADPV 后提高到 0.7967–0.8507。最终主表包含 26 个配置，并提供 2652 行场景—植株—方法—指标映射。
+我们还将 HDBSCAN 纳入主比较，使用最终混合 checkpoint，在相同的 6 个测试场景和 102 株 registry 上评价。HDBSCAN Base 的 F1 为 0.0278–0.0581，加入 ADPV 后提高到 0.7757–0.8450。最终主表包含 26 个配置，并提供 2652 行场景—植株—方法—指标映射。
 
 ### 6. 图表和表格更新
 
-- Figure 6 使用固定测试场景，并标注 scene ID、cluster ID 和 plant ID；
+- Figure 6 使用固定测试场景，并标注 scene ID、cluster ID 和 plant ID；全场景标注图使用相同的 K1/K2/K3 场景。
 - Figure 7 改为同株配对性状差值图，包含 95% CI 和 Holm 校正；
-- Figure 8 使用仅来自训练集和验证集的参数敏感性结果；
-- Figure 9 作为探索性跨作物泛化观察保留，用于展示方法在 maize/rapeseed 上的定性可迁移性；这些样本不属于固定 23 场景 cabbage 队列，也未参与调参或定量模型选择，因此仅作为初步观察，不用于支持广泛泛化结论；
-- Figure 10 使用固定测试集效率，并包含完整 ADPV/KNN-R；
-- Table 2–6 和补充映射/增益表均已从统一评价结果重新生成。
+- Figure 8 作为探索性跨作物泛化观察保留，用于展示方法在 maize/rapeseed 上的定性可迁移性；这些样本不属于固定 23 场景 cabbage 队列，也未参与调参或定量模型选择，因此仅作为初步观察，不用于支持广泛泛化结论；
+- Figure 9 使用固定测试集效率，并包含完整 ADPV/KNN-R；
+- Table 2–4、Table 6 和补充映射/增益表均已从统一评价结果重新生成；参数诊断不进入论文表格序列。
 
-### 6. Cover letter 与新投稿说明
+### 7. Cover letter 与新投稿说明
 
-Cover letter 已写明前稿编号，并逐项说明测试队列、同株配对性状、消融、参数选择、效率和图表修改。本次提交为新稿，不是仅针对审稿意见的邮件回复。
+Cover letter 已写明前稿编号，并逐项说明测试队列、同株配对性状、消融、效率和图表修改。本次提交为新稿，不是仅针对审稿意见的邮件回复。
 
 ## 三、主要修改总结
 
@@ -153,6 +151,7 @@ Cover letter 已写明前稿编号，并逐项说明测试队列、同株配对�
 4. 性状比较使用完全相同的配对植株。
 5. 报告配对差值、置信区间、统计检验、样本量和纳入/排除标准。
 6. 结论限制在已评价的队列、backbone、场景和性状范围内。
+7. 参数敏感性仅作为内部工程复核，不进入论文正文、表格、图或编辑回复的证据链。
 
 我们希望修改后的稿件和支持材料能够直接回应编辑的核心关切，并提供足够的可核查性。
 

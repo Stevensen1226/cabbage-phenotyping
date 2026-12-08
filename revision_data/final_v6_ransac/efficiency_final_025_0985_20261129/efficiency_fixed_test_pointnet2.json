@@ -1,0 +1,177 @@
+{
+  "summary": {
+    "preprocess_ms": {
+      "mean": 102.5740346716096,
+      "std": 53.43233031075247
+    },
+    "semantic_ms": {
+      "mean": 855.1800602581352,
+      "std": 444.55842432748943
+    },
+    "base_cluster_ms": {
+      "mean": 260.6227083597332,
+      "std": 146.38347034571342
+    },
+    "adpv_cluster_ms": {
+      "mean": 419.8829842886577,
+      "std": 276.70368912165253
+    },
+    "adpv_overhead_ms": {
+      "mean": 159.26027592892447,
+      "std": 131.16994697991296
+    },
+    "total_base_ms": {
+      "mean": 1218.376803289478,
+      "std": 637.7277521264853
+    },
+    "total_adpv_ms": {
+      "mean": 1377.6370792184025,
+      "std": 765.792918575479
+    },
+    "relative_overhead_pct": {
+      "mean": 11.599468272800914,
+      "std": 4.917013591772559
+    },
+    "fps_base": {
+      "mean": 0.9795660793373481,
+      "std": 0.38854707086680135
+    },
+    "fps_adpv": {
+      "mean": 0.8889153030252328,
+      "std": 0.37561280779436723
+    },
+    "gpu_peak_mb": {
+      "mean": 6286.6856960000005,
+      "std": 359.55551349853306
+    },
+    "n_scenes": 6,
+    "backbone": "pointnet2",
+    "model": "PointNet2-RGB",
+    "config_adpv": "revision_data/final_v6_ransac/configs/pointnet2_rgb_watershed_adpv_v6.yaml",
+    "config_base": "revision_data/final_v6_ransac/configs/pointnet2_rgb_watershed_base_v6.yaml",
+    "config_adpv_sha256": "d05fa1c4a22ea3d0eb76309b44ab039eff5c1c09202490adaf0745e38c1248d4",
+    "config_base_sha256": "a99d9cb54a2adc8f94d5a4e119cbf768be3d170c9f76069f4d2c56ee2302830d",
+    "hyperparameters": {
+      "min_peak_dist_m": 0.25,
+      "valley_depth_rel": 0.985,
+      "applied_to": "instance.pca_split"
+    },
+    "checkpoint_sha256": "c9c0691414b5760e19f332581319593864ad25c4d6c8474104693324151da7b5"
+  },
+  "per_scene": [
+    {
+      "backbone": "pointnet2",
+      "scene_id": "cloudR2",
+      "n_points": 127124,
+      "n_plant_points": 57107,
+      "base_instances": 4,
+      "adpv_instances": 8,
+      "preprocess_ms": 70.87204372510314,
+      "semantic_ms": 619.1077237017453,
+      "base_cluster_ms": 119.39588095992804,
+      "adpv_cluster_ms": 154.38582841306925,
+      "adpv_overhead_ms": 34.98994745314121,
+      "total_base_ms": 809.3756483867764,
+      "total_adpv_ms": 844.3655958399177,
+      "relative_overhead_pct": 4.323078847613236,
+      "fps_base": 1.2355202457513645,
+      "fps_adpv": 1.1843211103423368,
+      "gpu_peak_mb": 6433.281536
+    },
+    {
+      "backbone": "pointnet2",
+      "scene_id": "cloudR5",
+      "n_points": 125508,
+      "n_plant_points": 103082,
+      "base_instances": 9,
+      "adpv_instances": 10,
+      "preprocess_ms": 64.85462887212634,
+      "semantic_ms": 612.2441370971501,
+      "base_cluster_ms": 139.12730803713202,
+      "adpv_cluster_ms": 201.94714376702905,
+      "adpv_overhead_ms": 62.81983572989702,
+      "total_base_ms": 816.2260740064085,
+      "total_adpv_ms": 879.0459097363055,
+      "relative_overhead_pct": 7.6963769880014645,
+      "fps_base": 1.2251507662473284,
+      "fps_adpv": 1.1375970116281846,
+      "gpu_peak_mb": 6433.281536
+    },
+    {
+      "backbone": "pointnet2",
+      "scene_id": "cloudR9",
+      "n_points": 236140,
+      "n_plant_points": 199766,
+      "base_instances": 14,
+      "adpv_instances": 24,
+      "preprocess_ms": 119.76411426439881,
+      "semantic_ms": 966.3586430251598,
+      "base_cluster_ms": 313.22496430948377,
+      "adpv_cluster_ms": 552.1702067926526,
+      "adpv_overhead_ms": 238.94524248316884,
+      "total_base_ms": 1399.3477215990424,
+      "total_adpv_ms": 1638.2929640822113,
+      "relative_overhead_pct": 17.075473007532736,
+      "fps_base": 0.7146186645141313,
+      "fps_adpv": 0.6103914390917319,
+      "gpu_peak_mb": 6433.281536
+    },
+    {
+      "backbone": "pointnet2",
+      "scene_id": "cloudR12",
+      "n_points": 397653,
+      "n_plant_points": 326719,
+      "base_instances": 19,
+      "adpv_instances": 28,
+      "preprocess_ms": 201.0070439428091,
+      "semantic_ms": 1685.203384142369,
+      "base_cluster_ms": 511.86183001846075,
+      "adpv_cluster_ms": 889.8617159575224,
+      "adpv_overhead_ms": 377.99988593906164,
+      "total_base_ms": 2398.072258103639,
+      "total_adpv_ms": 2776.0721440427005,
+      "relative_overhead_pct": 15.762656219457647,
+      "fps_base": 0.41700161311685646,
+      "fps_adpv": 0.36022118594646235,
+      "gpu_peak_mb": 6434.241536
+    },
+    {
+      "backbone": "pointnet2",
+      "scene_id": "cloudR14",
+      "n_points": 185103,
+      "n_plant_points": 155279,
+      "base_instances": 14,
+      "adpv_instances": 19,
+      "preprocess_ms": 99.41617585718632,
+      "semantic_ms": 804.7792152501643,
+      "base_cluster_ms": 293.45305310562253,
+      "adpv_cluster_ms": 458.95339315757155,
+      "adpv_overhead_ms": 165.50034005194902,
+      "total_base_ms": 1197.6484442129731,
+      "total_adpv_ms": 1363.1487842649221,
+      "relative_overhead_pct": 13.81877468731707,
+      "fps_base": 0.8349695645930083,
+      "fps_adpv": 0.7335956364728373,
+      "gpu_peak_mb": 6433.281536
+    },
+    {
+      "backbone": "pointnet2",
+      "scene_id": "cloudR18",
+      "n_points": 103530,
+      "n_plant_points": 80503,
+      "base_instances": 10,
+      "adpv_instances": 15,
+      "preprocess_ms": 59.530201368033886,
+      "semantic_ms": 443.3872583322227,
+      "base_cluster_ms": 186.67321372777224,
+      "adpv_cluster_ms": 261.9796176441014,
+      "adpv_overhead_ms": 75.30640391632915,
+      "total_base_ms": 689.5906734280288,
+      "total_adpv_ms": 764.897077344358,
+      "relative_overhead_pct": 10.920449886883327,
+      "fps_base": 1.450135621801399,
+      "fps_adpv": 1.3073654346698442,
+      "gpu_peak_mb": 5552.746496
+    }
+  ]
+}

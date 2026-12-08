@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-11-29 08:53:22",
+  "scenes": [
+    "cloudR2",
+    "cloudR5",
+    "cloudR9",
+    "cloudR12",
+    "cloudR14",
+    "cloudR18"
+  ],
+  "models": [
+    "RandLA-Net",
+    "PointNet2-RGB",
+    "PointNeXt-L",
+    "PointGroup"
+  ],
+  "clustering": "hdbscan",
+  "hdbscan": {
+    "min_cluster_size": 500,
+    "min_samples": 10,
+    "cluster_selection_method": "eom"
+  },
+  "hyperparameters": {
+    "min_peak_dist_m": 0.25,
+    "valley_depth_rel": 0.985,
+    "applied_to": "instance.pca_split"
+  },
+  "rows": 48,
+  "plant_mapping_rows": 816,
+  "config_dir": "/home/ylzhang/Cabbage_revision/revision_data/final_v6_ransac/configs/hdbscan_20261112",
+  "output_dir": "/home/ylzhang/Cabbage_revision/revision_data/final_v6_ransac/hdbscan_final_025_0985_20261129"
+}

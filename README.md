@@ -109,12 +109,16 @@ cabbage_pheno/instance/clustering.py
 
 - Manuscript replacement text: `docs/COMPAG-D-26-10878_Revised_Manuscript_Text.md`
 - Fixed-cohort result report: `docs/COMPAG-D-26-10878_Fixed_Cohort_Results_CN.md`
-- Final main table: `revision_data/final_v6_ransac/manuscript_tables_20261111/Table2_main_results.csv`
-- Paired trait table: `revision_data/final_v6_ransac/manuscript_tables_20261111/Table3_paired_traits.csv`
-- Ablation table: `revision_data/final_v6_ransac/manuscript_tables_20261111/Table4_ablation.csv`
-- Sensitivity table: `revision_data/final_v6_ransac/manuscript_tables_20261111/Table5_sensitivity.csv`
-- Efficiency table: `revision_data/final_v6_ransac/manuscript_tables_20261111/Table6_efficiency.csv`
-- Scene–plant–method–metric mapping: `revision_data/final_v6_ransac/manuscript_tables_20261111/TableS_scene_plant_method_metric_mapping.csv`
+- Revision package and evidence boundary: `docs/COMPAG-D-26-10878_Revision_Package.md`
+- Final main table: `revision_data/final_v6_ransac/manuscript_tables_final_20261129/Table2_main_results.csv`
+- Paired trait table: `revision_data/final_v6_ransac/manuscript_tables_final_20261129/Table3_paired_traits.csv`
+- Corrected component-ablation tables: `revision_data/final_v6_ransac/manuscript_replacements_20261204/`
+- Sensitivity tables: `revision_data/final_v6_ransac/manuscript_tables_final_20261129/Table5_sensitivity_end2end.csv` and `Table5b_sensitivity_density.csv`
+- Efficiency table: `revision_data/final_v6_ransac/manuscript_tables_final_20261129/Table6_efficiency.csv`
+- Scene-plant-method-metric mapping: `revision_data/final_v6_ransac/main_unified_final_025_0985_20261129/scene_plant_method_metrics.csv`
+- Final figure index: `revision_data/final_v6_ransac/figures/PAPER_FIGURE_INDEX.md`
+- Phenotype plotting data: `docs/COMPAG-D-26-10878_Phenotype_Plot_Data_CN.xlsx`
+- Description audit: `docs/COMPAG-D-26-10878_Description_Audit_CN.md`
 
 ## Data Availability
 
